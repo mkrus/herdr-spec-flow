@@ -1,5 +1,9 @@
 # Spec Flow
 
+> **Moved.**
+> This mod now lives in the [`herdr/` folder of spec-flow](https://github.com/mkrus/spec-flow/tree/main/herdr).
+> This repository is archived.
+
 A side panel for the [Herdr](https://herdr.dev) app.
 It follows the active tab and shows where that tab's [spec-flow](https://github.com/mkrus/spec-flow) run is.
 It reads spec-flow's progress log.
